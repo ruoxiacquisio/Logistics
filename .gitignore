@@ -1,0 +1,55 @@
+# Root .gitignore for Logistics solution
+# Ignore Visual Studio temporary files, caches and local settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+
+# Rider
+.idea/
+
+# Logs
+logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.vite/
+
+# VS local solution cache
+*.slnx
+
+# Misc
+*.vsix
+*.cache
+
+# Do not ignore source files (ensure .cs, .csproj, .ts, .tsx, etc. remain tracked)
